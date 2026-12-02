@@ -42,4 +42,5 @@ credentials.json
 # Diagnostic reports and candidate evaluations
 reports/
 
-
+# Local agent instructions
+AGENTS.local.md

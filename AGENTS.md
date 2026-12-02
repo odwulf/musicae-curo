@@ -124,23 +124,3 @@ To implement a new streaming provider (e.g. Deezer or Spotify):
    ProviderRegistry.register("<provider_id>", MyProviderClass)
    ```
 5. Add unit tests in `tests/test_provider_<name>.py`.
-
----
-
-## 6. Git Commit Guidelines
-
-When preparing or proposing git commits in this repository, **you must adhere to the Seven Golden Rules**:
-
-1. **Separate subject from body with a blank line.**
-2. **Limit the subject line to 50 characters** (maximum 72 characters).
-3. **Capitalize the subject line** (unless using lowercase Conventional Commit prefixes like `feat:` or `fix:`).
-4. **Do not end the subject line with a period.**
-5. **Use the imperative mood in the subject line** (e.g., `Add feature`, `Fix bug`, not `Added` or `Fixes`).
-   - Rule of thumb: Complete the sentence *"If applied, this commit will `<subject>`"*.
-6. **Wrap body lines at 72 characters.**
-7. **Use the body to explain *what* and *why*, not *how*.**
-   - Format detailed points with bulleted lists (`- `).
-
-### Mandatory Validation Rule
-- **Always propose the commit message to the user for validation before executing `git commit`.**
-
